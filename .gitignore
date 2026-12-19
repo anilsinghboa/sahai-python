@@ -1,0 +1,23 @@
+# Python
+venv/
+venv_new/
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+node_modules/
